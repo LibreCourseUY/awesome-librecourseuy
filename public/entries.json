@@ -153,6 +153,31 @@
       "open_source": true
     },
     {
+      "name": "Uruleyes",
+      "url": "https://uruleyes.com/",
+      "description": "Backend of uruleyes.com, a plain-Spanish search engine for Uruguayan laws, decrees and case law: scrapers for Parliament, IMPO and the BJN, hybrid full-text and semantic search, and a read-only API.",
+      "category": "APIs",
+      "tags": [
+        "typescript",
+        "postgres",
+        "open-data",
+        "nlp",
+        "etl"
+      ],
+      "language": [
+        "TypeScript"
+      ],
+      "maintainers": [
+        "@nievasdev"
+      ],
+      "license": "AGPL-3.0",
+      "commercial": false,
+      "repository": "https://github.com/nievasdev/uruleyes",
+      "open_to_contributions": true,
+      "relationship": "community",
+      "open_source": true
+    },
+    {
       "name": "ClaudIA",
       "url": "https://github.com/gauchitodev/ClaudIA",
       "description": "WhatsApp bot for Uruguayan groups with AI conversation, games, economy, moderation, memory and autonomous interactions.",

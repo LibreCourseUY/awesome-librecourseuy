@@ -3,7 +3,7 @@
 
 A curated list of open source projects built by Uruguayan developers.
 
-116 projects and counting. Every entry is a JSON file in [`entries/`](entries/)
+117 projects and counting. Every entry is a JSON file in [`entries/`](entries/)
 or [`orgs/`](orgs/), validated by CI. Want to add yours? Read
 [CONTRIBUTING.md](CONTRIBUTING.md); you never edit this README by hand.
 
@@ -46,6 +46,7 @@ explains what listing means and when an entry is removed.
 - [audit-log-microservice](https://github.com/LibreCourseUY/audit-log-microservice): Microservice for centralized audit logging. ([@emiliano-go](https://github.com/emiliano-go))
 - [DGI RUC Consultation API Proxy](https://github.com/GerMP21/DGI-WS_PersonaGetActEmpresarial-Proxy-Client): REST API proxy for Uruguay's DGI RUC consultation service, handling SOAP requests, certificate signing and JSON responses ([@GerMP21](https://github.com/GerMP21))
 - [UruAPI](https://github.com/LibreCourseUY/UruAPI): API wrapping datosuruguay.com with programmatic access to Uruguay's daily economic indicators from official sources. ([@emiliano-go](https://github.com/emiliano-go) · [@nicolasgutierrezdev](https://github.com/nicolasgutierrezdev))
+- [Uruleyes](https://uruleyes.com/): Backend of uruleyes.com, a plain-Spanish search engine for Uruguayan laws, decrees and case law: scrapers for Parliament, IMPO and the BJN, hybrid full-text and semantic search, and a read-only API. ([@nievasdev](https://github.com/nievasdev))
 
 ### Mobile
 

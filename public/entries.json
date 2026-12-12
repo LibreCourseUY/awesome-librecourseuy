@@ -433,6 +433,31 @@
       "open_source": true
     },
     {
+      "name": "asterpipe",
+      "url": "https://github.com/carlosplanchon/asterpipe",
+      "description": "Turns an Android phone into a wireless GNSS receiver for Linux over Bluetooth PAN, feeding a local gpsd without using Wi-Fi.",
+      "category": "CLI Tools",
+      "tags": [
+        "linux",
+        "android",
+        "geolocation",
+        "cli",
+        "offline"
+      ],
+      "language": [
+        "Python"
+      ],
+      "maintainers": [
+        "@carlosplanchon"
+      ],
+      "license": "Apache-2.0",
+      "commercial": false,
+      "repository": "https://github.com/carlosplanchon/asterpipe",
+      "open_to_contributions": true,
+      "relationship": "community",
+      "open_source": true
+    },
+    {
       "name": "BT_Keys_Importer",
       "url": "https://github.com/joaquinlarroca/BT_Keys_Importer",
       "description": "Rust CLI that imports Bluetooth pairing keys from Windows into BlueZ to preserve device pairing across Windows and Linux dual boot",

@@ -3,7 +3,7 @@
 
 A curated list of open source projects built by Uruguayan developers.
 
-117 projects and counting. Every entry is a JSON file in [`entries/`](entries/)
+118 projects and counting. Every entry is a JSON file in [`entries/`](entries/)
 or [`orgs/`](orgs/), validated by CI. Want to add yours? Read
 [CONTRIBUTING.md](CONTRIBUTING.md); you never edit this README by hand.
 
@@ -66,6 +66,7 @@ explains what listing means and when an entry is removed.
 
 ### CLI Tools
 
+- [asterpipe](https://github.com/carlosplanchon/asterpipe): Turns an Android phone into a wireless GNSS receiver for Linux over Bluetooth PAN, feeding a local gpsd without using Wi-Fi. ([@carlosplanchon](https://github.com/carlosplanchon))
 - [BT_Keys_Importer](https://github.com/joaquinlarroca/BT_Keys_Importer): Rust CLI that imports Bluetooth pairing keys from Windows into BlueZ to preserve device pairing across Windows and Linux dual boot ([@joaquinlarroca](https://github.com/joaquinlarroca))
 - [cedulauy-mrz-scan](https://github.com/nicolasgutierrezdev/cedulauy-mrz-scan): Scan and parse the Machine Readable Zone (MRZ) of Uruguayan identity cards from photos or a live webcam feed. ([@nicolasgutierrezdev](https://github.com/nicolasgutierrezdev))
 - [checkcorruptedimages](https://github.com/carlosplanchon/checkcorruptedimages): Detect corrupted images by fully decoding them with Pillow in crash-isolated worker processes. ([@carlosplanchon](https://github.com/carlosplanchon))

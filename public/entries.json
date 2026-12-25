@@ -1294,6 +1294,29 @@
       "open_source": true
     },
     {
+      "name": "Python Formal",
+      "url": "https://carlosplanchon.github.io/python-formal/",
+      "description": "Research prototype that checks docstring contracts on small pure Python functions with Z3, finding counterexamples and ambiguous specifications, and exports proofs checked by Lean 4.",
+      "category": "Developer Tools",
+      "tags": [
+        "python",
+        "cli"
+      ],
+      "language": [
+        "Python",
+        "Lean"
+      ],
+      "maintainers": [
+        "@carlosplanchon"
+      ],
+      "license": "MIT",
+      "commercial": false,
+      "repository": "https://github.com/carlosplanchon/python-formal",
+      "open_to_contributions": true,
+      "relationship": "community",
+      "open_source": true
+    },
+    {
       "name": "RBG-Harness",
       "url": "https://github.com/emiliano-go/RBG",
       "description": "Single-LLM control plane for coding agents with deterministic retrieval, verification and small learned models.",

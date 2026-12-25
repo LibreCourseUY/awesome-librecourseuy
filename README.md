@@ -3,7 +3,7 @@
 
 A curated list of open source projects built by Uruguayan developers.
 
-118 projects and counting. Every entry is a JSON file in [`entries/`](entries/)
+119 projects and counting. Every entry is a JSON file in [`entries/`](entries/)
 or [`orgs/`](orgs/), validated by CI. Want to add yours? Read
 [CONTRIBUTING.md](CONTRIBUTING.md); you never edit this README by hand.
 
@@ -129,6 +129,7 @@ explains what listing means and when an entry is removed.
 - [opencode-bgj](https://github.com/emiliano-go/opencode-bgj): Standalone MCP server that gives the opencode agent tools to launch and supervise long-running shell jobs in the background. ([@emiliano-go](https://github.com/emiliano-go))
 - [Panopticon](https://github.com/emiliano-go/panopticon): Read-only unified index of repositories, Git history, releases, packages and CI metadata, exposed as a REST API, MCP server and dashboard. ([@emiliano-go](https://github.com/emiliano-go))
 - [PizzaJS Particle Creator](https://github.com/joaquinlarroca/PizzaJS-particle-creator): Visual particle effect editor for PizzaJS with adjustable particle parameters, live previews and generated code copying ([@joaquinlarroca](https://github.com/joaquinlarroca))
+- [Python Formal](https://carlosplanchon.github.io/python-formal/): Research prototype that checks docstring contracts on small pure Python functions with Z3, finding counterexamples and ambiguous specifications, and exports proofs checked by Lean 4. ([@carlosplanchon](https://github.com/carlosplanchon))
 - [RBG-Harness](https://github.com/emiliano-go/RBG): Single-LLM control plane for coding agents with deterministic retrieval, verification and small learned models. ([@emiliano-go](https://github.com/emiliano-go))
 - [rbxcs](https://github.com/SecondNewtonLaw/rbxcs): Work-in-progress C# to Luau transpiler for Roblox, with automatic binding generation at build time. ([@SecondNewtonLaw](https://github.com/SecondNewtonLaw))
 - [scripts](https://github.com/LibreCourseUY/scripts): A collection of community-contributed utility scripts, organized by programming language. ([@emiliano-go](https://github.com/emiliano-go))

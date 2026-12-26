@@ -1,7 +1,7 @@
 {
   "name": "FokDay",
   "url": "https://fokday.vercel.app",
-  "description": "Productivity tracker to log and protect your focus time, with an Android app.",
+  "description": "Local-first Android app in Spanish to track gym workouts and calories from a photo, with optional cloud backup.",
   "category": "Mobile",
   "tags": ["android", "react", "typescript"],
   "language": ["TypeScript"],

@@ -3,7 +3,7 @@
 
 A curated list of open source projects built by Uruguayan developers.
 
-119 projects and counting. Every entry is a JSON file in [`entries/`](entries/)
+120 projects and counting. Every entry is a JSON file in [`entries/`](entries/)
 or [`orgs/`](orgs/), validated by CI. Want to add yours? Read
 [CONTRIBUTING.md](CONTRIBUTING.md); you never edit this README by hand.
 
@@ -55,6 +55,7 @@ explains what listing means and when an entry is removed.
 - [RM-VidCamPro](https://github.com/gauchitodev/RM-VidCamPro): Android video camera for the RedMagic 10 Pro with lens switching during recording, stabilization and manual camera controls ([@gauchitodev](https://github.com/gauchitodev))
 - [SpiralUPnP](https://github.com/martinezanthony/spiralupnp): UPnP and DLNA media server for Android with local-network browser access, folder sharing and incoming file transfers ([@martinezanthony](https://github.com/martinezanthony))
 - [Velocidad Libre](https://github.com/gauchitodev/velocidad-libre): Offline Android speedometer with spoken speed announcements, trip history and support for six languages ([@gauchitodev](https://github.com/gauchitodev))
+- [FokDay](https://fokday.vercel.app/): Local-first Android app in Spanish to track gym workouts and calories from a photo, with optional cloud backup. ([@BerryUY](https://github.com/BerryUY))
 
 ### Desktop
 

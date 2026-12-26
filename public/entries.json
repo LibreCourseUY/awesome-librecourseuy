@@ -2284,6 +2284,29 @@
       "open_source": true
     },
     {
+      "name": "FokDay",
+      "url": "https://fokday.vercel.app/",
+      "description": "Local-first Android app in Spanish to track gym workouts and calories from a photo, with optional cloud backup.",
+      "category": "Mobile",
+      "tags": [
+        "android",
+        "react",
+        "typescript"
+      ],
+      "language": [
+        "TypeScript"
+      ],
+      "maintainers": [
+        "@BerryUY"
+      ],
+      "license": "MIT",
+      "commercial": true,
+      "repository": "https://github.com/BerryUY/fokday",
+      "open_to_contributions": true,
+      "relationship": "community",
+      "open_source": true
+    },
+    {
       "name": "brand",
       "url": "https://github.com/LibreCourseUY/brand",
       "description": "Official brand assets, logos, and visual identity guidelines for LibreCourseUY.",
